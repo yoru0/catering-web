@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap">
+    <link rel="stylesheet" href="../style/register.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/pages/home.html" class="logo">
+                <span class="highlight">C</span>ATERINGZ
+            </a>
+            <ul class="nav-links">
+                <li><a href="/pages/home.html">HOME</a></li>
+                <li><a href="/pages/products.html">PRODUCTS</a></li>
+                <li><a href="/pages/testimonial.html">TESTIMONIAL</a></li>
+                <li><a href="/pages/aboutus.html">ABOUT US</a></li>
+                <li><a href="/pages/register.html">REGISTER</a></li>
+            </ul>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div id="main-container">
+            <div id="form-container">
+                <div id="title">Welcome to Cateringz</div>
+                <form action="" id="register-form" onsubmit="validation(event)">
+                    <div class="label-floating">
+                        <input type="text" name="name" id="name" class="inputted" placeholder=" " required>
+                        <label for="name">Full Name</label>
+                    </div>
+    
+                    <div class="label-floating">
+                        <input type="email" name="email" id="email" class="inputted" placeholder=" " required>
+                        <label for="email">Email</label>
+                    </div>
+    
+                    <div class="label-floating">
+                        <input type="password" name="pass" id="pass" class="inputted" placeholder=" " required>
+                        <label for="pass">Password</label>
+                    </div>
+    
+                    <div class="label-floating">
+                        <input type="text" name="address" id="address" class="inputted" placeholder=" " required>
+                        <label for="address">Address</label>
+                    </div>
+    
+                    <div class="label-floating">
+                        <input type="date" name="dob" id="dob" class="inputted" placeholder="" required>
+                        <label for="dob">Date of Birth</label>
+                    </div>
+    
+                    <div class="label-floating">
+                        <select name="gender" id="gender" class="inputted" required>
+                            <option value="" disabled selected>Select Your Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                        <label for="gender">Gender</label>
+                    </div>
+    
+                    <div class="privacy-container">
+                        <input type="checkbox" name="privacy" id="privacy">
+                        <label for="privacy">I have read the terms and privacy policy</label>
+                      </div>                      
+    
+                    <div id="error-line"></div>
+                    <button type="submit" id="bttn-submit">REGISTER</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <a><span class="highlight">C</span>ATERINGZ</a>
+            </div>
+            <div class="footer-content">
+                <div class="footer-section links">
+                    <ul class="quick-links">
+                        <li><a href="/pages/home.html">HOME</a></li>
+                        <li><a href="/pages/products.html">PRODUCTS</a></li>
+                        <li><a href="/pages/testimonial.html">TESTIMONIAL</a></li>
+                        <li><a href="/pages/aboutus.html">ABOUT US</a></li>
+                        <li><a href="/pages/register.html">REGISTER</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section social">
+                    <ul class="social-text">
+                        <li><a href="https://www.tiktok.com/">TIKTOK</a></li>
+                        <li><a href="https://x.com/">TWITTER</a></li>
+                        <li><a href="https://youtube.com/">YOUTUBE</a></li>
+                        <li><a href="https://web.whatsapp.com/">WHATSAPP</a></li>
+                        <li><a href="https://www.instagram.com/">INSTAGRAM</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section about">
+                    <p>From our kitchen to your event, savor the flavors of excellence.</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Cateringz
+        </div>
+    </footer>
+
+    <script src="../script/register.js"></script>
+</body>
+</html>
